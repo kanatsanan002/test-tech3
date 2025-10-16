@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "bootstrap": "0.3.0",
+    "chart.js": "^4.5.1",
+    "jquery": "^3.7.1"
+  }
+}
